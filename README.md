@@ -133,8 +133,7 @@
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
 
 <div align="center">
-  <i>"Discipline is doing what needs to be done, even when you don't want to do it."</i><br><br>
-  ⭐ If you find my projects useful, consider starring them!
+  <i>"The mystery of life isn't a problem to solve, but a reality to experience."</i><br><br>
 </div>
 
 <img src="./assets/dune-footer.svg" alt="" width="100%" />
