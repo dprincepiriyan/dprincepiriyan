@@ -85,13 +85,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dprincepiriyan&show_icons=true&bg_color=1a120b&title_color=ffb347&text_color=f6e2c0&icon_color=e0822a&ring_color=e0822a&hide_border=true&rank_icon=github&cache_seconds=1800" alt="GitHub Stats" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com?user=dprincepiriyan&hide_border=true&background=1A120B&ring=E0822A&fire=FFB347&currStreakLabel=FFB347&sideNums=F6E2C0&sideLabels=E8A35A&currStreakNum=F6E2C0&dates=8A6A4A&stroke=3B2F22" alt="GitHub Streak" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dprincepiriyan&layout=compact&bg_color=1a120b&title_color=ffb347&text_color=f6e2c0&icon_color=e0822a&ring_color=e0822a&hide_border=true&cache_seconds=1800&langs_count=8" alt="Top Languages" />
-
-> ⚠️ If stats cards appear broken, it's a temporary rate-limit on the stats server — refresh in a few minutes.
 
 <img src="./assets/sandworm.svg" alt="Sandworm eating my contributions" />
 
