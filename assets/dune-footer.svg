@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="Desert dunes">
+  <style>
+    .far  { animation: drift 30s linear infinite; }
+    .near { animation: drift 18s linear infinite; }
+    @keyframes drift { from { transform: translateX(0) } to { transform: translateX(-900px) } }
+  </style>
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e08a3c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7a3b2a" stop-opacity=".35"/>
+    </linearGradient>
+    <!-- y matches at x=0 and x=900 so the drift loops seamlessly -->
+    <path id="f1" d="M0 55 C150 30 300 45 450 40 S750 25 900 55 V100 H0Z"/>
+    <path id="f2" d="M0 75 C120 60 280 65 420 78 S720 60 900 75 V100 H0Z"/>
+  </defs>
+  <rect width="900" height="100" fill="url(#fade)"/>
+  <g class="far"  fill="#a85f31"><use href="#f1"/><use href="#f1" x="900"/></g>
+  <g class="near" fill="#c97b3d"><use href="#f2"/><use href="#f2" x="900"/></g>
+</svg>
