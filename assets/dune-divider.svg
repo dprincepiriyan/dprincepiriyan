@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="">
+  <style>
+    .d { animation: drift 20s linear infinite; }
+    @keyframes drift { from { transform: translateX(0) } to { transform: translateX(-450px) } }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#e0822a" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#e0822a"/>
+      <stop offset="1" stop-color="#e0822a" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m"><rect width="900" height="24" fill="url(#g)"/></mask>
+    <!-- 450px wave tile repeated three times; y matches at the seams -->
+    <path id="w" d="M0 14 C75 4 150 4 225 14 S375 24 450 14" fill="none" stroke-width="2"/>
+  </defs>
+  <g mask="url(#m)" stroke="#ffb347">
+    <g class="d"><use href="#w"/><use href="#w" x="450"/><use href="#w" x="900"/></g>
+  </g>
+</svg>
