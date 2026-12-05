@@ -23,6 +23,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/sandworm.py ${{ github.repository_owner }} assets/sandworm.svg
+      - name: Generate stats card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/stats_card.py ${{ github.repository_owner }} assets/stats-card.svg
       - name: Commit & Push
         run: |
           git config user.name github-actions

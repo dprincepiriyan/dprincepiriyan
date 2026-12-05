@@ -85,6 +85,8 @@
 
 <div align="center">
 
+<img src="./assets/stats-card.svg" alt="GitHub stats and top languages" />
+
 <img src="https://github-readme-streak-stats.herokuapp.com?user=dprincepiriyan&hide_border=true&background=1A120B&ring=E0822A&fire=FFB347&currStreakLabel=FFB347&sideNums=F6E2C0&sideLabels=E8A35A&currStreakNum=F6E2C0&dates=8A6A4A&stroke=3B2F22" alt="GitHub Streak" />
 
 <img src="./assets/sandworm.svg" alt="Sandworm eating my contributions" />

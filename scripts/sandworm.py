@@ -20,16 +20,21 @@ QUERY = """query($u:String!){user(login:$u){contributionsCollection{contribution
 totalContributions weeks{contributionDays{contributionLevel}}}}}}"""
 
 
-def fetch(user, token):
+def graphql(query, user, token):
+    """Run a query taking $u:String! and return its `user` object."""
     req = urllib.request.Request(
         "https://api.github.com/graphql",
-        data=json.dumps({"query": QUERY, "variables": {"u": user}}).encode(),
+        data=json.dumps({"query": query, "variables": {"u": user}}).encode(),
         headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"},
     )
     body = json.load(urllib.request.urlopen(req, timeout=30))
     if body.get("errors") or not (body.get("data") or {}).get("user"):
         sys.exit(f"GitHub API error: {body.get('errors') or 'user not found'}")
-    cal = body["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    return body["data"]["user"]
+
+
+def fetch(user, token):
+    cal = graphql(QUERY, user, token)["contributionsCollection"]["contributionCalendar"]
     weeks = [[d["contributionLevel"] for d in w["contributionDays"]] for w in cal["weeks"]]
     return weeks, cal["totalContributions"]
 

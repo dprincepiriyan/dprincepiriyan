@@ -18,3 +18,19 @@ times = [float(t.split(";")[1]) for t in re.findall(r'keyTimes="(0;[^"]+)"', svg
 m = float(re.search(r'keyPoints="0;1;1" keyTimes="0;([\d.]+);1"', svg).group(1))
 assert times == sorted(times) and 0 < times[0] and times[-1] < m, (times[:3], m)
 print("ok", len(times), "spice cells")
+
+# stats card: summarize + render on fake API data
+from stats_card import render as render_card, summarize
+
+repo = lambda stars, langs: {"stargazerCount": stars, "languages": {"edges": [{"size": s, "node": {"name": n}} for n, s in langs]}}
+user = {"followers": {"totalCount": 7},
+        "contributionsCollection": {"totalCommitContributions": 400, "restrictedContributionsCount": 50,
+            "totalPullRequestContributions": 12, "totalIssueContributions": 3, "totalPullRequestReviewContributions": 1,
+            "contributionCalendar": {"totalContributions": 587}},
+        "repositories": {"totalCount": 2, "nodes": [repo(2, [("Java", 600), ("Python", 300)]), repo(0, [("Java", 100), ("C++", 0)])]}}
+stats, langs = summarize(user)
+assert dict(stats)["Commits"] == 450 and dict(stats)["Stars earned"] == 2
+assert langs[0] == ("Java", 70.0) and abs(sum(p for _, p in langs) - 100) < 1e-9
+ET.fromstring(render_card(stats, langs))
+ET.fromstring(render_card(stats, []))  # brand-new account with no code
+print("ok stats card")
