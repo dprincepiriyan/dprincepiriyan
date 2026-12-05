@@ -124,19 +124,6 @@
 
 ---
 
-## 🌱 Skill Progression
-
-| Domain | Level |
-|---|---|
-| Data Structures & Algorithms | ████████░░ 80% |
-| Full-Stack Web Dev | ███████░░░ 70% |
-| Cloud & Infrastructure | █████░░░░░ 50% |
-| Low-latency / Systems | ██████░░░░ 60% |
-| Fintech / Quant ML | ████░░░░░░ 40% |
-| Quantum Computing | ██░░░░░░░░ 20% |
-
----
-
 ## 📬 Connect With Me
 
 <div align="center">
