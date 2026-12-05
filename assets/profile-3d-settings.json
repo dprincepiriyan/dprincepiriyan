@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-dune.svg",
+  "backgroundColor": "#1a120b",
+  "foregroundColor": "#f6e2c0",
+  "strongColor": "#ffb347",
+  "weakColor": "#8a6a4a",
+  "radarColor": "#e0822a",
+  "growingAnimation": true,
+  "contribColors": ["#2e2418", "#7a4a1e", "#b8651f", "#e0822a", "#ffb347"]
+}

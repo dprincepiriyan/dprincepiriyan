@@ -95,7 +95,7 @@
 
 <img src="./assets/sandworm.svg" alt="Sandworm eating my contributions" />
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
+<img src="./profile-3d-contrib/profile-dune.svg" alt="3D Contribution Graph" />
 
 </div>
 
