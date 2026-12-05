@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=D.%20Prince%20Piriyan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=CS%20Undergrad%20%7C%20Fintech%20Builder%20%7C%20Low-Latency%20Enthusiast&descAlignY=58&descSize=16&descColor=a0c4ff" />
+<img src="./assets/dune-header.svg" alt="D. Prince Piriyan" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=475%2B+LeetCode+Problems+%F0%9F%94%A5;AWS+Cloud+Practitioner+%E2%98%81%EF%B8%8F;Targeting+EU+%E2%80%94+Netherlands+%2F+Finland+%F0%9F%8C%8D;Building+in+Java+%C2%B7+Python+%C2%B7+React" alt="Typing SVG" />
 
@@ -92,6 +92,8 @@
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dprincepiriyan&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&langs_count=8" alt="Top Languages" />
 
 > ⚠️ If stats cards appear broken, it's a temporary rate-limit on the stats server — refresh in a few minutes.
+
+<img src="./assets/sandworm.svg" alt="Sandworm eating my contributions" />
 
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
 
