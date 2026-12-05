@@ -93,6 +93,8 @@
 
 > ⚠️ If stats cards appear broken, it's a temporary rate-limit on the stats server — refresh in a few minutes.
 
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
+
 </div>
 
 ---
