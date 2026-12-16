@@ -147,7 +147,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 2024  ──▶  AWS Cloud Practitioner Certified
 2025  ──▶  Cognifyz Internship — TaskFlow (full-stack, 8 tasks)
 2025  ──▶  Hack-A-League Bangalore — Multi-agent AI system
-2025  ──▶  580+ LeetCode problems solved
+2025  ──▶  500+ LeetCode problems solved
 2026  ──▶  DataSentinel, Retinopathy and agent-bridge
 2026+ ──▶  Targeting EU (Netherlands / Finland) — Fintech & Systems Engineering
 ```
