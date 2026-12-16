@@ -3,14 +3,14 @@
 
 <img src="./assets/dune-header.svg" alt="D. Prince Piriyan" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=E8A35A&center=true&vCenter=true&width=600&lines=AI+systems+tested+on+real+data;500%2B+LeetCode+Problems+%F0%9F%94%A5;AWS+Cloud+Practitioner+%E2%98%81%EF%B8%8F;Targeting+EU+%E2%80%94+Netherlands+%2F+Finland+%F0%9F%8C%8D;Building+in+Java+%C2%B7+Python+%C2%B7+React" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=E8A35A&center=true&vCenter=true&width=600&lines=AI+systems+tested+on+real+data;580%2B+LeetCode+Problems+%F0%9F%94%A5;AWS+Cloud+Practitioner+%E2%98%81%EF%B8%8F;Targeting+EU+%E2%80%94+Netherlands+%2F+Finland+%F0%9F%8C%8D;Building+in+Java+%C2%B7+Python+%C2%B7+React" alt="Typing SVG" />
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=dprincepiriyan&color=e0822a&style=flat&label=Profile+Views)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/d-prince-piriyan-b215ba32a)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/NLYhJOAhBq/)
-![LeetCode](https://img.shields.io/badge/500%2B_Problems-FFA116?style=flat&logo=leetcode&logoColor=black)
+![LeetCode](https://img.shields.io/badge/580%2B_Problems-FFA116?style=flat&logo=leetcode&logoColor=black)
 
 </div>
 
@@ -23,7 +23,7 @@
 - 🎓 Pre-final year **CSE student** @ Chennai Institute of Technology (2024–2028)
 - 🌍 Long-term goal: Software Engineer in **Netherlands / Finland** (Fintech + Low-latency)
 - ☁️ **AWS Cloud Practitioner** certified
-- 💻 **500+ LeetCode** problems solved — Java is my weapon of choice
+- 💻 **580+ LeetCode** problems solved — Java is my weapon of choice
 - 🌐 Multilingual: Tamil · Telugu · Hindi · English
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
@@ -110,7 +110,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 🥇  Hack-A-League Bangalore  —  Multi-agent autonomous business ops system
 💼  Cognifyz Internship       —  Built TaskFlow (Node, MongoDB, Redis, Bull, JWT, OAuth)
 ☁️  AWS Cloud Practitioner   —  Certified
-🎯  500+ LeetCode             —  Sliding Window · Two Pointers · Backtracking · DP
+🎯  580+ LeetCode             —  Sliding Window · Two Pointers · Backtracking · DP
 🔐  Cybersecurity Hackathon   —  UI/UX Lead on Awareness Platform (Figma)
 ```
 
@@ -147,7 +147,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 2024  ──▶  AWS Cloud Practitioner Certified
 2025  ──▶  Cognifyz Internship — TaskFlow (full-stack, 8 tasks)
 2025  ──▶  Hack-A-League Bangalore — Multi-agent AI system
-2025  ──▶  500+ LeetCode problems solved
+2025  ──▶  580+ LeetCode problems solved
 2026  ──▶  DataSentinel, Retinopathy and agent-bridge
 2026+ ──▶  Targeting EU (Netherlands / Finland) — Fintech & Systems Engineering
 ```
