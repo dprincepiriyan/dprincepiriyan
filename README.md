@@ -62,10 +62,11 @@
 
 | Project | Stack | Status |
 |---|---|---|
-| 🦇 **Batman Protocol** — Gamified life OS | React Native · Firebase · Anthropic API | 🔨 In Progress |
-| ⚛️ **Quantum ML Research** | Qiskit · Python | 📖 Exploring |
+| 🛰️ **[DataSentinel](https://github.com/dprincepiriyan/DataSentinel)** — Self-healing data pipelines | Python · DuckDB · FastAPI · Ollama | 🔨 In Progress |
+| 👁️ **[Retinopathy](https://github.com/dprincepiriyan/Retinopathy)** — Retinal disease screening | PyTorch · Streamlit | 🔨 In Progress |
+| 🤝 **[agent-bridge](https://github.com/dprincepiriyan/agent-bridge)** — Two coding agents, one project | Python · Rich · prompt_toolkit | ⚡ Active |
+| 🎵 **[ipod-player](https://github.com/dprincepiriyan/ipod-player)** — Offline Android music player | Kotlin | ⚡ Active |
 | 🧩 **LeetCode Patterns Mastery** | Java · DSA | ⚡ Active |
-| 🌍 **EU Career Roadmap** | Fintech · Low-latency | 📐 Planning |
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
 
