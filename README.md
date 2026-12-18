@@ -30,13 +30,13 @@
 
 ## 🏆 Featured Projects
 
-### 🛰️ [DataSentinel](https://github.com/dprincepiriyan/DataSentinel)
+### [DataSentinel](https://github.com/dprincepiriyan/DataSentinel)
 
 Detects broken data pipelines, then an LLM agent writes a fix, tests it in a sandbox and deploys it once a person approves. Replayed on NYC taxi data from 2009 to 2025, rules plus agent handled **7 of 7 real changes with no wrong fixes**.
 
 <p align="center"><a href="https://github.com/dprincepiriyan/DataSentinel"><img src="https://raw.githubusercontent.com/dprincepiriyan/DataSentinel/HEAD/docs/demo.gif" alt="DataSentinel finds payments arriving in cents, tests a fix and recovers the pipelines after approval" width="700" /></a></p>
 
-### 👁️ [Retinopathy](https://github.com/dprincepiriyan/Retinopathy)
+### [Retinopathy](https://github.com/dprincepiriyan/Retinopathy)
 
 Screens retinal photos for disease and grades diabetic retinopathy, with heatmaps showing where the model looked. **QWK 0.925 on held-out APTOS**, and 0.933 AUC for referable cases on Messidor-2, an external dataset it never trained on. Research prototype, not a medical device.
 
@@ -44,7 +44,7 @@ Screens retinal photos for disease and grades diabetic retinopathy, with heatmap
 
 <p align="center"><sub>Fundus photos: <a href="https://dx.doi.org/10.21227/H25W98">IDRiD</a> (Porwal et al.), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resized and contrast-enhanced, with heatmap overlays.</sub></p>
 
-### 🤝 [agent-bridge](https://github.com/dprincepiriyan/agent-bridge)
+### [agent-bridge](https://github.com/dprincepiriyan/agent-bridge)
 
 Lets Claude Code and Google Antigravity plan and build a project together. **Every turn is a git commit**, and when a test command is set it must pass before the run counts as done.
 
