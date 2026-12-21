@@ -92,7 +92,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
 
-## 🐪 Currently Building
+## Currently Building
 
 | Project | Stack | Status |
 |---|---|---|
@@ -104,7 +104,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
 
-## ☀️ Highlights
+## Highlights
 
 ```
 🥇  Hack-A-League Bangalore  —  Multi-agent autonomous business ops system
@@ -116,7 +116,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
 
-## 🪐 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -130,7 +130,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
 
-## 🦂 LeetCode Stats
+## LeetCode Stats
 
 <div align="center">
 
@@ -140,7 +140,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
 
-## 📜 Journey
+## Journey
 
 ```
 2024  ──▶  Started CSE @ Chennai Institute of Technology
