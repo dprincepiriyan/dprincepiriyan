@@ -154,7 +154,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
 
-## 🌙 Connect With Me
+## Connect With Me
 
 <div align="center">
 
