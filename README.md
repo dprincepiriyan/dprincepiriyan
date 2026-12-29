@@ -52,7 +52,7 @@ Lets Claude Code and Google Antigravity plan and build a project together. **Eve
 
 ### 🏜️ [My-Dune](https://github.com/dprincepiriyan/My-Dune)
 
-Just for fun: a Dune desktop for Arch Linux, built with Claude Code on niri and Quickshell. The desert turns to moonlight at 18:00, **a sandworm surfaces when the CPU works hard**, and the right password on the lock screen calls the worm.
+Just for fun: a Dune desktop for Arch Linux, built on niri and Quickshell. The desert turns to moonlight at 18:00, **a sandworm surfaces when the CPU works hard**, and the right password on the lock screen calls the worm.
 
 <p align="center"><a href="https://github.com/dprincepiriyan/My-Dune"><img src="https://raw.githubusercontent.com/dprincepiriyan/My-Dune/HEAD/docs/demo.gif" alt="My-Dune turning from day to night, a sandworm rising, and the lock screen" width="700" /></a></p>
 
