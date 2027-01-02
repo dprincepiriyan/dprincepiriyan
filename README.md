@@ -105,7 +105,7 @@ Just for fun: a Dune desktop for Arch Linux, built on niri and Quickshell. The d
 | 🛰️ **[DataSentinel](https://github.com/dprincepiriyan/DataSentinel)** — Self-healing data pipelines | Python · DuckDB · FastAPI · Ollama | 🔨 In Progress |
 | 👁️ **[Retinopathy](https://github.com/dprincepiriyan/Retinopathy)** — Retinal disease screening | PyTorch · Streamlit | 🔨 In Progress |
 | 🤝 **[agent-bridge](https://github.com/dprincepiriyan/agent-bridge)** — Two coding agents, one project | Python · Rich · prompt_toolkit | ⚡ Active |
-| 🎵 **[ipod-player](https://github.com/dprincepiriyan/ipod-player)** — Offline Android music player | Kotlin | ⚡ Active |
+| 🏜️ **[My-Dune](https://github.com/dprincepiriyan/My-Dune)** — Dune Themed arch dotfiles | quickshell | ⚡ Active |
 | 🧩 **LeetCode Patterns Mastery** | Java · DSA | ⚡ Active |
 
 <p align="center"><img src="./assets/dune-divider.svg" alt="" width="100%" /></p>
